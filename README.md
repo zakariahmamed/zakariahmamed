@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Zakaria 👋
+# Hi, I'm Zakaria
 
 ### Computer Science Student | 42 Brussels
 ### C Programming • Linux • Algorithms • Software Engineering
@@ -12,7 +12,7 @@ data structures, and algorithmic problem-solving.
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 I'm a Computer Science student passionate about understanding
 how software works, from memory management and system calls
@@ -24,15 +24,15 @@ and rigorous code evaluations.
 
 I focus on writing clean, reliable, and well-understood code.
 
-## 🚀 My 42 Journey
+##  My 42 Journey
 
 | Project | Status | Focus |
 |---------|--------|-------|
 | Libft | ✅ Validated | C library, memory management, linked lists |
-| [ft_printf](https://github.com/zakariahmamed/Ft_printf42) | ✅ 100/100 | Variadic functions, formatting, system calls |
-| Push_swap | 🔄 In Progress | Data structures, sorting, algorithmic complexity |
+| [ft_printf] | ✅ Validated | Variadic functions, formatting, system calls |
+| Push_swap | ✅ Validated | Data structures, sorting, algorithmic complexity |
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 **Programming:** C
 
@@ -47,7 +47,7 @@ I focus on writing clean, reliable, and well-understood code.
 - Algorithms and complexity analysis
 - Debugging, testing, and code review
 
-## 📌 Featured Projects
+##  Featured Projects
 
 ### Libft
 A custom C library implementing standard functions,
@@ -65,7 +65,7 @@ A reimplementation of the C printf function.
 Currently exploring sorting algorithms, stack operations,
 and optimization under constrained operations.
 
-## 🎯 Current Goals
+##  Current Goals
 
 - Strengthen my foundations in systems programming
 - Design and analyze efficient algorithms
