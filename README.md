@@ -53,7 +53,7 @@ I focus on writing clean, reliable, and well-understood code.
 A custom C library implementing standard functions,
 memory manipulation utilities, and linked list operations.
 
-### [ft_printf](https://github.com/zakariahmamed/Ft_printf42)
+### ft_printf
 A reimplementation of the C printf function.
 
 - 100/100 at 42
