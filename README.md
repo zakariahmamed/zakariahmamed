@@ -1,50 +1,44 @@
 
+
 <div align="center">
 
-<table>
-<tr>
-<td align="left">
+# I build to understand.
 
-<strong>● ● ● &nbsp; zakaria@42-brussels</strong>
-</td>
-<td align="right">
-<strong>ONLINE</strong>
-</td>
-</tr>
-<tr>
-<td colspan="2" align="left">
+### Hello, I'm Zakaria.
 
-# Hello, World! I'm Zakaria.
+Software Engineering Student · 42 Brussels
 
-### Software Engineering Student · 42 Brussels
+*Exploring software from the inside out.*
 
-Exploring the foundations of software, one problem at a time.
+</div>
 
-</td>
-</tr>
-<tr>
-<td colspan="2" align="left">
+---
 
-**CURRENTLY BUILDING**
+### `01 / EXPLORED`
 
-### A deeper understanding of software.
+| Project | Focus | Status |
+|:---|:---|:---:|
+| [Libft](https://github.com/zakariahmamed/libft_42belguim) | Memory & C |
+| [ft_printf](https://github.com/zakariahmamed/Ft_printf42) | Variadic functions |
+| [Push_swap](https://github.com/zakariahmamed/push_swap_42) | Algorithms |
+| [Get Next Line](https://github.com/zakariahmamed/Get_Next_Line_42) | File descriptors |
 
-`C` · `Linux` · `Algorithms` · `Memory` · `Systems`
+### `02 / TOOLBOX`
 
-</td>
-</tr>
-<tr>
-<td align="left">
+`C` · `Linux` · `Git` · `Make` · `GCC` · `Algorithms`
 
-**42 Brussels**
+### `03 / MY APPROACH`
 
-</td>
-<td align="right">
+I believe good engineering starts with understanding.
 
-Learning by building.
+I enjoy exploring how things work under the hood, solving problems, testing edge cases, and learning from every implementation.
 
-</td>
-</tr>
-</table>
+---
+
+<div align="center">
+
+### Understand. Build. Break. Improve.
+
+*One problem at a time.*
 
 </div>
